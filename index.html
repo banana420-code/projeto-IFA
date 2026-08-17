@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Web Acesível - Ferramentas de Distinção de Cores para Daltônicos</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Estrutura focada em acessibilidade para Baixa Visão e Daltonismo */
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 1.25rem; /* ~20px */
+            line-height: 1.8;
+            color: #ffffff;
+            background-color: #121212; /* Fundo escuro antirreflexo */
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            background-color: #000000;
+            color: #c40e0e; /* Amarelo sobre preto: altíssimo contraste */
+            padding: 2.5rem 1.5rem;
+            text-align: center;
+            border-bottom: 4px solid #490404;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 0.8rem;
+            letter-spacing: 0.05em;
+        }
+
+        header p {
+            font-size: 1.4rem;
+            color: #ffffff;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 2.5rem auto;
+            padding: 0 1.5rem;
+            flex: 1;
+        }
+
+        .card {
+            background: #1e1e1e;
+            border: 3px solid #ffffff;
+            border-radius: 12px;
+            padding: 2rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .card h2 {
+            color: #cc0505;
+            font-size: 2.2rem;
+            margin-bottom: 1.2rem;
+            border-bottom: 3px solid #810b0b;
+            padding-bottom: 0.5rem;
+            display: inline-block;
+        }
+
+        .card p {
+            margin-bottom: 1.5rem;
+            font-size: 1.3rem;
+        }
+
+        .image-gallery {
+            display: block;
+            margin-top: 1.5rem;
+        }
+
+        .image-container {
+            background-color: #000000;
+            border: 3px solid #db3434;
+            border-radius: 10px;
+            padding: 1.2rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .image-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 6px;
+            border: 2px solid #ffffff;
+            background-color: #ffffff;
+        }
+
+        .image-caption {
+            margin-top: 1.2rem;
+            font-size: 1.2rem;
+            color: #ffffff;
+            background-color: #262626;
+            padding: 1.2rem;
+            border-left: 6px solid #b62121;
+            border-radius: 4px;
+        }
+
+        .image-caption strong {
+            color: #ff0000;
+            display: block;
+            font-size: 1.4rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .tag {
+            display: inline-block;
+            background-color: #6d0101;
+            color: #ffffff;
+            font-weight: bold;
+            padding: 0.3rem 0.9rem;
+            border-radius: 4px;
+            font-size: 1.1rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #771e1e;
+            color: #000000;
+            font-weight: bold;
+            padding: 1rem 2rem;
+            border: 3px solid #ffffff;
+            border-radius: 8px;
+            cursor: pointer;
+            text-decoration: none;
+            font-size: 1.3rem;
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        .btn:hover, .btn:focus {
+            background-color: #00e676;
+            color: #000000;
+            outline: 4px solid #ffffff;
+        }
+
+        ul {
+            margin-left: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        li {
+            margin-bottom: 0.8rem;
+            font-size: 1.3rem;
+        }
+
+        footer {
+            background-color: #000000;
+            color: #ffffff;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: auto;
+            border-top: 4px solid #500808;
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Recursos e Ferramentas para Daltônicos</h1>
+        <p>Página acessível com 3 soluções visuais que ajudam pessoas daltônicas a distinguir cores no dia a dia.</p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Como Daltônicos Distinguem Cores?</h2>
+            <p>Pessoas com daltonismo utilizam **sistemas de identificação simbólica**, **tecnologia de realidade aumentada/filtros** e **tecnologia óptica (óculos com filtros de comprimento de onda)** para identificar e diferenciar tons no seu cotidiano.</p>
+        </section>
+
+        <section class="card">
+            <h2>3 Imagens de Soluções que Ajudam a Distinguir Cores</h2>
+            <p>Abaixo estão 3 exemplos práticos de tecnologias e métodos criados especificamente para auxiliar daltônicos:</p>
+
+            <div class="image-gallery">
+
+                <!-- Exemplo 1: Sistema ColorADD -->
+                <div class="image-container">
+                    <span class="tag">Solução 1: Código de Cores Monocromático</span>
+                    <img 
+                        src="https://www.coloraddsocial.org/static/img/code_logo.png"
+                        alt="Código ColorADD: alfabeto de símbolos geométricos que representam cores primárias e secundárias para daltônicos."
+                    >
+                    <div class="image-caption">
+                        <strong>1. Sistema ColorADD (Alfabeto de Cores para Daltônicos)</strong>
+                        <p><strong>Como ajuda a distinguir cores:</strong> O ColorADD é um código gráfico universal que associa símbolos geométricos simples a cada cor primária (Vermelho = barra diagonal para a esquerda, Amarelo = barra diagonal para a direita, Azul = triângulo apontado para baixo). Ao combinar os símbolos, a pessoa lê a cor exata (ex.: Vermelho + Amarelo = Laranja), sem depender da visão de cor.</p>
+                        <p><strong>Onde é utilizado:</strong> Lápis de cor, roupas, transporte público, hospitais e embalagens de produtos.</p>
+                    </div>
+                </div>
+
+                <!-- Exemplo 2: Filtros Digitais e Aplicativos -->
+                <div class="image-container">
+                    <span class="tag">Solução 2: Aplicativos e Realidade Aumentada</span>
+                    <img 
+                        src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1000&q=80" 
+                        alt="Pessoa segurando um smartphone apontando para um ambiente colorido com um aplicativo detector de cores."
+                    >
+                    <div class="image-caption">
+                        <strong>2. Aplicativos Detectores de Cor e Filtros de Contraste</strong>
+                        <p><strong>Como ajuda a distinguir cores:</strong> Aplicativos móveis (como Color Identification, Color Blind Pal e recursos nativos de acessibilidade do iOS/Android) utilizam a câmera do celular para analisar o ambiente em tempo real. Eles indicam o nome exato da cor na tela em texto legível e aplicam filtros Daltonize que aumentam o contraste entre o vermelho e o verde.</p>
+                        <p><strong>Onde é utilizado:</strong> Na escolha de roupas, compras no supermercado e interpretação de mapas e gráficos.</p>
+                    </div>
+                </div>
+
+                <!-- Exemplo 3: Óculos com Filtros Notáveis (EnChroma) -->
+                <div class="image-container">
+                    <span class="tag">Solução 3: Lentes com Filtro Óptico Espacial</span>
+                    <img 
+                        src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=1000&q=80" 
+                        alt="Óculos de sol estilo moderno com lentes especiais reflexivas em um fundo iluminado."
+                    >
+                    <div class="image-caption">
+                        <strong>3. Óculos para Daltonismo (Filtros Ópticos Seletores)</strong>
+                        <p><strong>Como ajuda a distinguir cores:</strong> Lentes especiais (como as desenvolvidas pela EnChroma) possuem camadas de filtros ópticos que bloqueiam comprimentos de onda específicos de luz onde ocorre a sobreposição entre os cones do vermelho e do verde nos olhos. Isso aumenta o contraste entre essas duas cores, permitindo que a pessoa daltônica as diferencie com clareza.</p>
+                        <p><strong>Onde é utilizado:</strong> Em atividades ao ar livre, passeios na natureza, leitura de sinais de trânsito e apreciação de obras de arte.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Resumo das Soluções</h2>
+            <ul>
+                <li><strong>ColorADD:</strong> Alfabeto gráfico baseado em formas geométricas para leitura direta da cor.</li>
+                <li><strong>Aplicativos Digitais:</strong> Leitura em voz alta e alteração de contraste via câmera do celular.</li>
+                <li><strong>Lentes Filtrantes:</strong> Separação dos comprimentos de luz para diferenciação de vermelho e verde no olho humano.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Guia de Recursos de Acessibilidade para Daltonismo e Baixa Visão.</p>
+    </footer>
+
+</body>
+</html>
